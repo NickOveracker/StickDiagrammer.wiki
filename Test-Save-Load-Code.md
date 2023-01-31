@@ -1,4 +1,5 @@
-`// Compact the grid to send to the server.
+`
+// Compact the grid to send to the server.
 packGrid() {
     let cell;
     let terminals = this.getTerminals();
@@ -140,4 +141,5 @@ load() {
         this.unpackGrid(JSON.parse(xhr.responseText));
     };
     xhr.send();
-}`
+}
+`
