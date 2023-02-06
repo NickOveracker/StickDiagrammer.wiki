@@ -11,3 +11,6 @@ function _arrayBufferToBase64( buffer ) {
 }
 
 _arrayBufferToBase64(foo);
+
+USE THIS TO COMPRESS/DECOMPRESS:
+https://rotemdan.github.io/lzutf8/demo/
